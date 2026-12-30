@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 17,
-  "name": "17.0",
-  "notes": "Sign in with user ID and password",
+  "code": 18,
+  "name": "18.0",
+  "notes": "Update and logout buttons at the top",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 17,
-  "name": "17.0",
-  "notes": "Sign in with user ID and password",
+  "code": 18,
+  "name": "18.0",
+  "notes": "Update and logout buttons at the top",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 19,
-  "name": "19.0",
-  "notes": "Sign in with user ID and password",
+  "code": 20,
+  "name": "20.0",
+  "notes": "Update and logout buttons at the top",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 19,
-  "name": "19.0",
-  "notes": "Sign in with user ID and password",
+  "code": 20,
+  "name": "20.0",
+  "notes": "Update and logout buttons at the top",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
