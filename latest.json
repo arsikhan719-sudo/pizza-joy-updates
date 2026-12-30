@@ -16,5 +16,11 @@
   "name": "16.0",
   "notes": "Staff app: choose Counter staff or Rider at login",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
+ },
+ "counter": {
+  "code": 16,
+  "name": "16.0",
+  "notes": "Counter PC app",
+  "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
