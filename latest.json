@@ -1,20 +1,20 @@
 {
  "admin": {
-  "code": 14,
-  "name": "14.0",
-  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "code": 15,
+  "name": "15.0",
+  "notes": "Staff app: choose Counter staff or Rider at login",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 14,
-  "name": "14.0",
-  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "code": 15,
+  "name": "15.0",
+  "notes": "Staff app: choose Counter staff or Rider at login",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 15,
-  "name": "15.0",
-  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "code": 16,
+  "name": "16.0",
+  "notes": "Staff app: choose Counter staff or Rider at login",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  }
 }
