@@ -6,9 +6,9 @@
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 23,
-  "name": "23.0",
-  "notes": "Rider screen: deliveries, km, live location and directions",
+  "code": 24,
+  "name": "24.0",
+  "notes": "Rider phone rings for new delivery orders",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
