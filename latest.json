@@ -1,0 +1,20 @@
+{
+ "admin": {
+  "code": 14,
+  "name": "14.0",
+  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
+ },
+ "staff": {
+  "code": 14,
+  "name": "14.0",
+  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
+ },
+ "pc": {
+  "code": 15,
+  "name": "15.0",
+  "notes": "Kitchen slip, cash receipt, dine-in steps, rider distance",
+  "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
+ }
+}
