@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 22,
-  "name": "22.0",
-  "notes": "Add items to an order that is already placed",
+  "code": 23,
+  "name": "23.0",
+  "notes": "Rider screen: deliveries, km, live location and directions",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 22,
-  "name": "22.0",
-  "notes": "Add items to an order that is already placed",
+  "code": 23,
+  "name": "23.0",
+  "notes": "Rider screen: deliveries, km, live location and directions",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 23,
-  "name": "23.0",
-  "notes": "Add items to an order that is already placed",
+  "code": 24,
+  "name": "24.0",
+  "notes": "Rider screen: deliveries, km, live location and directions",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 23,
-  "name": "23.0",
-  "notes": "Add items to an order that is already placed",
+  "code": 24,
+  "name": "24.0",
+  "notes": "Rider screen: deliveries, km, live location and directions",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
