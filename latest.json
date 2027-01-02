@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 28,
-  "name": "28.0",
-  "notes": "Deal flavours and drinks; repeat customers by phone",
+  "code": 29,
+  "name": "29.0",
+  "notes": "New printed bill layout and order note",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 28,
-  "name": "28.0",
-  "notes": "Deal flavours and drinks; repeat customers by phone",
+  "code": 29,
+  "name": "29.0",
+  "notes": "New printed bill layout and order note",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 28,
-  "name": "28.0",
-  "notes": "Deal flavours and drinks; repeat customers by phone",
+  "code": 29,
+  "name": "29.0",
+  "notes": "New printed bill layout and order note",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 28,
-  "name": "28.0",
-  "notes": "Deal flavours and drinks; repeat customers by phone",
+  "code": 29,
+  "name": "29.0",
+  "notes": "New printed bill layout and order note",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
