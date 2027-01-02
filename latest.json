@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 25,
-  "name": "25.0",
-  "notes": "Sign in with Gmail; each person sets their own password",
+  "code": 26,
+  "name": "26.0",
+  "notes": "New menu: salads, ice cream, shakes; Baby Deals separate",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 25,
-  "name": "25.0",
-  "notes": "Sign in with Gmail; each person sets their own password",
+  "code": 26,
+  "name": "26.0",
+  "notes": "New menu: salads, ice cream, shakes; Baby Deals separate",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 25,
-  "name": "25.0",
-  "notes": "Sign in with Gmail; each person sets their own password",
+  "code": 26,
+  "name": "26.0",
+  "notes": "New menu: salads, ice cream, shakes; Baby Deals separate",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 25,
-  "name": "25.0",
-  "notes": "Sign in with Gmail; each person sets their own password",
+  "code": 26,
+  "name": "26.0",
+  "notes": "New menu: salads, ice cream, shakes; Baby Deals separate",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
