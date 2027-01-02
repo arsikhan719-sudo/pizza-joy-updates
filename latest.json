@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 23,
-  "name": "23.0",
-  "notes": "Rider screen: deliveries, km, live location and directions",
+  "code": 25,
+  "name": "25.0",
+  "notes": "Sign in with Gmail; each person sets their own password",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 24,
-  "name": "24.0",
-  "notes": "Rider phone rings for new delivery orders",
+  "code": 25,
+  "name": "25.0",
+  "notes": "Sign in with Gmail; each person sets their own password",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 24,
-  "name": "24.0",
-  "notes": "Rider screen: deliveries, km, live location and directions",
+  "code": 25,
+  "name": "25.0",
+  "notes": "Sign in with Gmail; each person sets their own password",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 24,
-  "name": "24.0",
-  "notes": "Rider screen: deliveries, km, live location and directions",
+  "code": 25,
+  "name": "25.0",
+  "notes": "Sign in with Gmail; each person sets their own password",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
