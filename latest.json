@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 27,
-  "name": "27.0",
-  "notes": "Special Pizza section and Drinks",
+  "code": 28,
+  "name": "28.0",
+  "notes": "Deal flavours and drinks; repeat customers by phone",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 27,
-  "name": "27.0",
-  "notes": "Special Pizza section and Drinks",
+  "code": 28,
+  "name": "28.0",
+  "notes": "Deal flavours and drinks; repeat customers by phone",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 27,
-  "name": "27.0",
-  "notes": "Special Pizza section and Drinks",
+  "code": 28,
+  "name": "28.0",
+  "notes": "Deal flavours and drinks; repeat customers by phone",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 27,
-  "name": "27.0",
-  "notes": "Special Pizza section and Drinks",
+  "code": 28,
+  "name": "28.0",
+  "notes": "Deal flavours and drinks; repeat customers by phone",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
