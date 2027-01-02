@@ -1,26 +1,26 @@
 {
  "admin": {
-  "code": 29,
-  "name": "29.0",
-  "notes": "New printed bill layout and order note",
+  "code": 30,
+  "name": "30.0",
+  "notes": "Main PC can print counter orders",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/admin.apk"
  },
  "staff": {
-  "code": 29,
-  "name": "29.0",
-  "notes": "New printed bill layout and order note",
+  "code": 30,
+  "name": "30.0",
+  "notes": "Main PC can print counter orders",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/staff.apk"
  },
  "pc": {
-  "code": 29,
-  "name": "29.0",
-  "notes": "New printed bill layout and order note",
+  "code": 30,
+  "name": "30.0",
+  "notes": "Main PC can print counter orders",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/pc.pjupdate"
  },
  "counter": {
-  "code": 29,
-  "name": "29.0",
-  "notes": "New printed bill layout and order note",
+  "code": 30,
+  "name": "30.0",
+  "notes": "Main PC can print counter orders",
   "url": "https://raw.githubusercontent.com/arsikhan719-sudo/pizza-joy-updates/main/counter.pjupdate"
  }
 }
